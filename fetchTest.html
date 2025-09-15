@@ -1,0 +1,20 @@
+<html>
+<head>
+
+</head>
+<body>
+
+
+<script>
+async function getData()
+{
+	const d = await fetch('http://localhost:6500/');
+	const data = await d.json();
+	console.log(data);
+}
+
+
+getData();
+</script>
+</body>
+</html>
